@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large dataset files (keep structure but ignore large files)
+dataset/*/images/*.jpg
+dataset/*/images/*.jpeg
+dataset/*/images/*.png
+dataset/*/images/*.JPG
+dataset/*/images/*.JPEG
+dataset/*/images/*.PNG
+dataset/*/input/*.jpg
+dataset/*/input/*.jpeg
+dataset/*/input/*.png
+dataset/*/input/*.JPG
+dataset/*/input/*.JPEG
+dataset/*/input/*.PNG
+dataset/*/images_*/*.jpg
+dataset/*/images_*/*.jpeg
+dataset/*/images_*/*.png
+dataset/*/images_*/*.JPG
+dataset/*/images_*/*.JPEG
+dataset/*/images_*/*.PNG
+
+# COLMAP outputs
+dataset/*/distorted/
+dataset/*/sparse/
+dataset/*/stereo/
+
+# Training outputs
+outputs/
+*.ply
+
+# Compiled extensions
+*.so
+*.dll
+*.dylib
+
+# CUDA
+*.cu.o
+*.ptx
+
+# Logs
+*.log
+logs/
